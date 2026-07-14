@@ -1,0 +1,162 @@
+﻿{
+  "name": "Мой ТВ Каталог",
+  "description": "Персональный каталог для TInstaller",
+  "version": "1.0",
+  "updated": "2026-07-08",
+  "author": "Пользователь",
+  "categories": [
+    {
+      "name": "IPTV тв каналы",
+      "apps": [
+        {
+          "name": "Polza iptv",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1pblhvmHJi-mbSy9QftHKLTagGnlERM34&export=download"
+        },
+        {
+          "name": "ТВ+HD",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1PJYjN_uTpl6CDMWFBYxeiTpCQzl53ygw&export=download"
+        }
+      ]
+    },
+    {
+      "name": "YouTube",
+      "apps": [
+        {
+          "name": "ByeByeDPI",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1cVAEbI7DtO2mF5E2IlnFEFMbdlDfIp28&export=download"
+        },
+        {
+          "name": "YouTube-Tizen",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1-QBAI7myB6kF8DiFNKpNjPVScr19LTOT&export=download"
+        },
+        {
+          "name": "Настройки byebye dpi",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1TVK2gvfml2eb8iFAffGWotOmp95I7oi7&export=download"
+        }
+      ]
+    },
+    {
+      "name": "Кинотеатры",
+      "apps": [
+        {
+          "name": "Lift-TV",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1zYMaW-w83YEeONwmViYzUq-VxgX6tvR6&export=download"
+        },
+        {
+          "name": "Seena",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1nodc_s7u5L2kHh8uNjTcGTTY05w304ep&export=download"
+        },
+        {
+          "name": "Zona-mod",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1vlONJEhr84NGCvZfioaGnDhWQlq-Wr8w&export=download"
+        },
+        {
+          "name": "Zona-official",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1FNDGmgUzC4d4bbRp98hM5ZRhy0qlKqFS&export=download"
+        }
+      ]
+    },
+    {
+      "name": "По желанию",
+      "apps": [
+        {
+          "name": "App-installer",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1WsbGL7Yg3sBkaCGGSy-lvOREL5cEA0zM&export=download"
+        },
+        {
+          "name": "Fast Task Killer TV",
+          "package": "",
+          "version": "4.0.4",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1dWRFOte5252eEjVuED4izfBYj7H9V6qq&export=download"
+        },
+        {
+          "name": "File manager",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1DdyNJRm3CnxP6YTZuHkYLhVkN6NZqlM8&export=download"
+        },
+        {
+          "name": "Num",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1dSy4WzB2c3WtPSJ9rTqyt6n5V3RGfgjn&export=download"
+        },
+        {
+          "name": "Radio",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=14ZR2-v7Buz4ppoZ1hXXg6FUkwDRh7pAw&export=download"
+        },
+        {
+          "name": "Rustore",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1U5NLFb-UigHwajnYVcArht97faMFqKW-&export=download"
+        },
+        {
+          "name": "Torrserver",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1UMeIUOkah6eRPcoXiwDle8gO6J3KS4aZ&export=download"
+        },
+        {
+          "name": "Vimu-плеер",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1gV50oWybGhUHPHnO9ABAze04Brog8Wra&export=download"
+        },
+        {
+          "name": "Браузер",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1df8ekM6KcKtpxyihqVfpn1o5tyQiADLy&export=download"
+        },
+        {
+          "name": "Камин",
+          "package": "",
+          "version": "",
+          "description": "",
+          "url": "https://drive.google.com/uc?id=1spArbt44HbM9SS7CBf0QwFTGYMkuLhAB&export=download"
+        }
+      ]
+    }
+  ]
+}
